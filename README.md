@@ -193,7 +193,4 @@ Mean 3D Positioning Error: ~42 meters
 
 ---
 
-## 📄 License
 
-This project is intended for **academic and research use only**.
-Owner : Shashank Jha - VIT Chennai | shashankshiv.jha@gmail.com
