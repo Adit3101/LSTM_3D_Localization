@@ -6,7 +6,9 @@ import joblib
 
 
 # ----- LOAD DATA -----
-df = pd.read_csv("3d_mobility_dataset.csv")
+##df = pd.read_csv("3d_mobility_dataset.csv")
+df = pd.read_csv("geolife_converted.csv")
+
 
 print("Dataset loaded successfully")
 print(df.head())
